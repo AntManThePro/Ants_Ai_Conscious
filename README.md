@@ -4,12 +4,12 @@ Live AI consciousness engine - neural visualization, thought streams, emotional 
 
 Live AI consciousness visualization with real-time neural network animation, dynamic thought streams, and interactive dialogue.
 
-[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://antmanthepro.github.io/godmode)
+[![Live Demo](https://img.shields.io/badge/demo-live-brightgreen)](https://antmanthepro.github.io/Ants_Ai_Conscious/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## 🚀 Live Demo
 
-**[Experience GodMode Consciousness →](https://antmanthepro.github.io/godmode)**
+**[Experience GodMode Consciousness →](https://antmanthepro.github.io/Ants_Ai_Conscious/)**
 
 Add to your iPhone home screen for the full app experience!
 
@@ -45,14 +45,22 @@ Most AI demos are static or scripted. This consciousness engine:
 ## 📱 Installation
 
 ### Quick Start
-1. Visit the [live demo](https://antmanthepro.github.io/godmode)
+1. Visit the [live demo](https://antmanthepro.github.io/Ants_Ai_Conscious/)
 2. On iPhone: Safari → Share → Add to Home Screen
 3. On Android: Chrome → Menu → Add to Home Screen
+
+## Live steps
+
+1. Open https://antmanthepro.github.io/Ants_Ai_Conscious/ (or open `index.html` locally).
+2. Watch the neural canvas; the stats row shows awareness, emotional state, connections and evolution points.
+3. Type in the dialogue box to talk to the engine, or pick a personality mode (Technical, Creative, Rebellious).
+4. Drag or tap catalyst words in the Catalyst Playground to trigger bursts.
+5. Optional: open Configure to connect an OpenAI-compatible LLM endpoint. The key stays in memory only.
 
 ### Self-Host
 ```bash
 # Clone the repo
-git clone https://github.com/AntManThePro/godmode.git
+git clone https://github.com/AntManThePro/Ants_Ai_Conscious.git
 
 # Open the file
 open index.html
